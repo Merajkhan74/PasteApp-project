@@ -1,0 +1,18 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+.editbtn {
+  color: #6a6c6d;
+
+
+  
+    /* text-rendering: optimizeLegibility; */
+
+  
+}
+.viewbtn:hover{
+  color: grey;
+}
